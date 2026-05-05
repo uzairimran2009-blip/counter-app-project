@@ -5,7 +5,7 @@ import { faMinus } from "@fortawesome/free-solid-svg-icons";
 import { faPlus } from "@fortawesome/free-solid-svg-icons";
 import { faArrowRotateLeft } from "@fortawesome/free-solid-svg-icons";
 
-function Counter() {
+const Counter = () => {
   const [count, setCount] = useState(0);
 
   const decreament = () => {
